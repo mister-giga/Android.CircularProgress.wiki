@@ -1,5 +1,7 @@
 Welcome to the Android.CircularProgress wiki!
 
+![image](https://github.com/mister-giga/Android.CircularProgress/blob/master/Screen%20Shot%202018-03-23%20at%209.48.52%20PM.png?raw=true)
+
 simple usage and many customisations 
 
 
