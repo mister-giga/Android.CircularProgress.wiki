@@ -2,6 +2,8 @@ Welcome to the Android.CircularProgress wiki!
 
 simple usage and many customisations 
 
+
+
      <mpdc.android.CircularProgress
         android:id="@+id/donut_progress"
         android:layout_width="wrap_content"
