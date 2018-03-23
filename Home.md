@@ -2,8 +2,7 @@ Welcome to the Android.CircularProgress wiki!
 
 simple usage and many customisations 
 
-`<mpdc.android.CircularProgress
-        android:layout_marginLeft="50dp"
+     <mpdc.android.CircularProgress
         android:id="@+id/donut_progress"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -17,4 +16,4 @@ simple usage and many customisations
         app:donut_text_color="#0000ff"
         app:donut_text="30 Days left"
         app:donut_background_color="#ffff00"
-        app:donut_circle_starting_degree="-90" />`
+        app:donut_circle_starting_degree="-90" />
